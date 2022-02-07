@@ -1,4 +1,10 @@
-The main aim of FOCUS is to fine-map TWAS associations at GWAS risk regions. FOCUS takes as input 1) GWAS summary statistics, 2) reference LD, and 3) eQTL weight database. Given these data, FOCUS can finemap in a tissue-agnostic or tissue-prioritized approach. 
+The main aim of FOCUS is to fine-map TWAS associations at GWAS risk regions. FOCUS takes as input 
+
+1. GWAS summary statistics
+2. reference LD
+3. eQTL weight database.
+
+Given these data, FOCUS can fine-map in a tissue-agnostic or tissue-prioritized approach. 
 
 The basic command for fine-mapping is
 
