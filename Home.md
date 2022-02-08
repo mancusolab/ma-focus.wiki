@@ -37,4 +37,4 @@ In the software, we provide several genome-wide independent regions:
 
 * `grch37.eur.loci.bed`: use `--locations 37:EUR` for independent genomic regions across EUR.
 
-You can use your own independent risk region files by directly specifying the path after `--locations`. Please make sure that your files contain column names "chrom", "start", "stop" for the chromosome name, regions start position, and region stop position.
+You can use your own independent risk region files by directly specifying the path after `--locations`. Please make sure that your files contain column names `chrom`, `start`, `stop` for the chromosome name, regions start position, and region stop position.
