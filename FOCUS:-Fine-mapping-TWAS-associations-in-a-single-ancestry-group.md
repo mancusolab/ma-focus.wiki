@@ -33,6 +33,7 @@ The output from the finemap operation is a table:
   
 | Column | Description |
 | ------ | ----------- |
+| block | independent genomic region chrom:start-chrom:stop |
 | ens_gene_id | Ensembl gene ID |
 | ens_tx_id | Ensemble transcript ID |
 | mol_name | Name of the gene/linc/pseudogene |
@@ -42,13 +43,15 @@ The output from the finemap operation is a table:
 | chrom | Chromosome |
 | tx_start | Transcription start site |
 | tx_stop | Transcription stop site |
-| inference | Inference procedure for model (e.g., LASSO, BSLMM) |
-| cv.R2 | Cross-validation predictive Rsquared |
-| cv.R2.pval | P-value of the Cross-validation |
-| twas_z | Marginal TWAS Z score |
-| pip | Marginal posterior inclusion probability |
-| in_cred_set | Flag indicating whether or not model is included in the credible set |
-| region | Identifier for the genomic region |
+| block_genes | number of genes in the region to set the prior probability for a gene to be causal |
+| inference_pop1 | Inference procedure for model (e.g., LASSO, BSLMM) |
+| inter_z_pop1 | intercept of z scores when regressing out average tagged pleiotropic associations, None if intercept = False |
+| cv.R2_pop1 | Cross-validation predictive Rsquared |
+| cv.R2.pval_pop1 | P-value of the Cross-validation |
+| twas_z_pop1 | Marginal TWAS Z score |
+| pip_pop1 | Marginal posterior inclusion probability |
+| in_cred_set_pop1 | Flag indicating whether or not model is included in the credible set |
+| ldregion_pop1 | LD regions from reference genome |
 
 We recommend using reference LD from [LDSC](https://data.broadinstitute.org/alkesgroup/LDSCORE/1000G_Phase3_plinkfiles.tgz).
 
