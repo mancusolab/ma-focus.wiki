@@ -47,3 +47,5 @@ You can use your own independent risk region files by directly specifying the pa
 We have default gencode files with both v37 and v38 available with the software. Please specify this with `--prior-prob gencode38` or `--prior-prob gencode38`. 
 
 You can use your own gencode files by directly specifying the path after `--prior-prob`. Please make sure that your files are in `tsv` format and contain column names `chrom`, `start`, `stop` for the chromosome name, regions start position, and region stop position. `chrom` has to be integer such as `1, 2, 3` (not `chr1, chr2, chr3, ...`).
+
+We recommend to make sure that your gencode files do not contain duplicated rows (genes).
