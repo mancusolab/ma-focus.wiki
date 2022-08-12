@@ -32,13 +32,13 @@ and independent genomic regions across multiple ancestries by modified LDetect p
 
 In the software, we provide several genome-wide independent regions:
 
-* `grch37.eur.afr.loci.bed`: use `--locations 37:EUR-AFR` for independent genomic regions across EUR and AFR ancestries.
+* `grch37.eur.afr.loci.bed`: use `--locations 37:EUR-AFR` for independent genomic regions across EUR and AFR ancestries. `--locations 38:EUR-AFR` for the GRCh38 version.
 
-* `grch37.eur.eas.afr.loci.bed`: use `--locations 37:EUR-EAS-AFR` for independent genomic regions across EUR, EAS, and AFR ancestries.
+* `grch37.eur.eas.afr.loci.bed`: use `--locations 37:EUR-EAS-AFR` for independent genomic regions across EUR, EAS, and AFR ancestries.  `--locations 38:EUR-EAS-AFR` for the GRCh38 version.
 
-* `grch37.eur.eas.loci.bed`: use `--locations 37:EUR-EAS` for independent genomic regions across EUR and EAS ancestries.
+* `grch37.eur.eas.loci.bed`: use `--locations 37:EUR-EAS` for independent genomic regions across EUR and EAS ancestries.  `--locations 38:EUR-EAS` for the GRCh38 version.
 
-* `grch37.eur.loci.bed`: use `--locations 37:EUR` for independent genomic regions across EUR.
+* `grch37.eur.loci.bed`: use `--locations 37:EUR` for independent genomic regions across EUR.  `--locations 38:EUR` for the GRCh38 version.
 
 You can use your own independent risk region files by directly specifying the path after `--locations`. Please make sure that your bed files contain column names `chrom`, `start`, `stop` for the chromosome name, regions start position, and region stop position. `chrom` has to be integer such as `1, 2, 3` (not `chr1, chr2, chr3, ...`).
 
